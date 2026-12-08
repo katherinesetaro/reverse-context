@@ -1,6 +1,8 @@
 # reverse-context
 
-Turns any GitHub repo or website into a compact, agent-ready context block. I use it daily: when I pull a new open-source tool into my stack, or study a competitor's site, the agent already in the session reads this output and writes the teardown, the integration plan or the build prompt. No second model, no extra API bill.
+A context engineering tool that converts any GitHub repository or public website into compact, structured context for AI analysis.
+
+**Business application:** technology evaluation, market research and integration planning. The active AI agent works directly from the output, so no additional model or API key is required.
 
 ```bash
 python reverse_context.py owner/repo
@@ -12,17 +14,17 @@ python reverse_context.py https://example.com
 
 **Website:** title, meta description, H1-H3 headings, stack hints (Next.js, React, Vue, Shopify, Squarespace, WordPress, Webflow, Vercel, Tailwind, Stripe, Google Analytics) and up to 25 page links.
 
-The coding agent (Claude Code in my setup) reads the output and writes the teardown or the build prompt itself, so there is no second model bill.
+The output is plain text and works with any AI environment, including Claude Code, Codex and Gemini.
 
-## Why
+## Design rationale
 
-[GitReverse](https://github.com/filiksyos/gitreverse) (MIT) does this as a web app, but its "reverse" step needs a paid LLM key. When the agent already in the session is the model, the only missing piece is clean context, which is what this script produces.
+[GitReverse](https://github.com/filiksyos/gitreverse) (MIT) provides a comparable web application that relies on a separate LLM key. This tool supplies the context alone and leaves analysis to the agent already in use.
 
 ## Requirements
 
 Python 3.12+ (standard library only). Uses the public GitHub API; set `GITHUB_TOKEN` to raise the rate limit.
 
-**Status:** in daily use since October 2026.
+**Status:** in use since October 2026.
 
 ## License
 
